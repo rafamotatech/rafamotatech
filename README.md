@@ -6,10 +6,14 @@
 
 ## 🚀 Tecnologias
 
-\<div>   \<img src="[https://skillicons.dev/icons?i=python,html,css,js,git,github,sqlite,flask](https://skillicons.dev/icons?i=python,html,css,js,git,github,sqlite,flask)" /> \</div>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,html,css,js,git,github,sqlite,flask](https://skillicons.dev/icons?i=python,html,css,js,git,github,sqlite,flask)" /> \</p>
+
+**Banco de dados:**
 
 - SQL
 - SQLite
+
+
 
 ## 📂 Projetos
 
