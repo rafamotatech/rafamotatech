@@ -55,7 +55,6 @@ Busco uma oportunidade de estágio ou posição júnior na área de tecnologia, 
 
 - LinkedIn: [Rafael Mota](https://linkedin.com/in/rafael-mota-6bb07628b)
 - GitHub: [rafamotatech](https://github.com/rafamotatech)
-
-
+- Instagram: [@rafamota.dev](https://www.instagram.com/rafamota.dev/)
 
 
